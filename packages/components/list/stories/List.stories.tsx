@@ -15,7 +15,8 @@ export default {
   argTypes: {
     as: {
       table: { defaultValue: { summary: 'ul' } },
-      control: { type: 'select', options: ['ul', 'ol'] },
+      control: 'select',
+      options: ['ul', 'ol'],
     },
     className: { control: { disable: true } },
     testId: { control: { disable: true } },
