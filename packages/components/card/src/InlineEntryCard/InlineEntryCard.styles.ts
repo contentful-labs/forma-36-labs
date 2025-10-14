@@ -25,6 +25,7 @@ export const getInlineEntryCardStyles = () => {
         paddingTop: 0,
         paddingLeft: tokens.spacingS,
         paddingRight: tokens.spacing2Xs,
+        position: 'relative',
         '[data-card-part="wrapper"]': {
           display: 'inline-flex',
           flexDirection: 'row-reverse',
@@ -41,12 +42,9 @@ export const getInlineEntryCardStyles = () => {
         },
       });
     },
-    skeleton: css({
-      display: 'inline-flex',
-      border: `1px solid ${tokens.gray300}`,
-      borderTopRightRadius: tokens.borderRadiusSmall,
-      borderBottomRightRadius: tokens.borderRadiusSmall,
-      padding: tokens.spacingXs,
+    skeletonBody: css({
+      alignSelf: 'center',
+      justifySelf: 'start',
     }),
   };
 };

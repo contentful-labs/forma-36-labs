@@ -107,7 +107,13 @@ export const WithLoadingState: Story<InlineEntryCardProps> = (args) => {
 };
 
 WithLoadingState.args = {
+  actions: [
+    <MenuItem key="copy">Copy</MenuItem>,
+    <MenuItem key="delete">Delete</MenuItem>,
+  ],
   isLoading: true,
+  status: 'published',
+  title: 'Loading entry...',
 };
 
 export const Overview: Story<InlineEntryCardProps> = () => {

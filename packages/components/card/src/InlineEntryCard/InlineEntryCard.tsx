@@ -36,13 +36,21 @@ export const InlineEntryCard = ({
 
   if (isLoading) {
     return (
-      <Skeleton.Container
-        className={styles.skeleton}
-        svgHeight="1.25rem"
-        svgWidth="6rem"
+      <BaseCard
+        {...otherProps}
+        isLoading={false}
+        className={cx(styles.root({ status }), className)}
+        header={header}
+        testId={testId}
       >
-        <Skeleton.BodyText numberOfLines={1} />
-      </Skeleton.Container>
+        <Skeleton.Container
+          className={styles.skeletonBody}
+          svgHeight="1.25rem"
+          svgWidth="6rem"
+        >
+          <Skeleton.BodyText numberOfLines={1} />
+        </Skeleton.Container>
+      </BaseCard>
     );
   }
 
@@ -50,6 +58,7 @@ export const InlineEntryCard = ({
     <Tooltip placement="bottom" content={title}>
       <BaseCard
         {...otherProps}
+        isLoading={false}
         className={cx(styles.root({ status }), className)}
         header={header}
         testId={testId}
